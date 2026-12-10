@@ -1,0 +1,6 @@
+id,origin,destination,carrier,status,eta_days,cost_brl
+1001,Rio de Janeiro,São Paulo,Carrier A,Delivered,0,4200
+1002,Curitiba,Belo Horizonte,Carrier B,In Transit,1,3850
+1003,Recife,Salvador,Carrier C,At Risk,3,2670
+1004,Brasília,Uberlândia,Carrier A,Delivered,0,1980
+1005,Porto Alegre,Florianópolis,Carrier D,In Transit,2,1420
